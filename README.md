@@ -1,2 +1,2 @@
 # Web-Based-Skill-Swap-Application
-A web-based skill-swapping application that allows users to trade knowledge, learn new talents, and collaborate through a peer-to-peer barter system.
+A simple Java-based web application that allows users to share their skills and learn new skills by connecting with other users. It helps users create profiles, post skills, request skill exchanges, and manage swap requests through an easy-to-use interface.
